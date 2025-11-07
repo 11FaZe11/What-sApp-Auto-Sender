@@ -1,6 +1,13 @@
 # 🚀 WhatsApp & Excel Automation Suite 🤖
 
 This project contains two powerful Python scripts designed to streamline your workflow for processing Excel data and sending personalized bulk WhatsApp messages.
+## Installation
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/11FaZe11/What-sApp-Auto-Sender
+    ```
+
 
 ## ✨ Features
 
@@ -76,5 +83,4 @@ Now, use the **WhatsApp Messenger** to send personalized messages using the file
 
 The script will take over, opening WhatsApp Web and sending the personalized messages one by one. Sit back and watch the automation happen!
 
----
-*This README was generated and improved by GitHub Copilot.*
+
